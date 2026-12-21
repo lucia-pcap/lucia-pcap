@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Lucía Pan</h1>
-<h3 align="center">Cybersecurity Engineer | Computer Engineering student @ FIB-UPC, Barcelona</h3>
+<h3 align="center">Cybersecurity Engineer | Computer Engineering student @ FIB-UPC </h3>
 
 <p align="center">
   <a href="https://lucia-pcap.github.io/"><img src="https://img.shields.io/badge/Portfolio-A8456B?style=for-the-badge" alt="Portfolio"></a>
