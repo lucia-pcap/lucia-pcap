@@ -1,4 +1,4 @@
-<h1 align="center">Hi 👋, I'm Lucía Pan</h1>
+<h1 align="center">Hi 👋, I am Lucía </h1>
 <h3 align="center">Cybersecurity Engineer | Computer Engineering student @ FIB-UPC </h3>
 
 <p align="center">
