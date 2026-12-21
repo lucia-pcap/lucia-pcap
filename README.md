@@ -26,7 +26,7 @@
 
 ![SonarQube](https://img.shields.io/badge/SonarQube-4E9BCD?style=for-the-badge&logo=sonarqubeserver&logoColor=white) ![Black Duck](https://img.shields.io/badge/Black%20Duck-4B2E83?style=for-the-badge) ![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=for-the-badge&logo=trivy&logoColor=white) ![Grype](https://img.shields.io/badge/Grype-5B6CFF?style=for-the-badge) ![Syft](https://img.shields.io/badge/Syft-3A86C8?style=for-the-badge) ![OWASP ZAP](https://img.shields.io/badge/OWASP%20ZAP-00549E?style=for-the-badge&logo=zap&logoColor=white) ![DefectDojo](https://img.shields.io/badge/DefectDojo-1F3B64?style=for-the-badge)
 
-Vulnerability triage and patching, OWASP Top 10, OWASP ASVS, API security, AI agent orchestration, OSINT
+Vulnerability triage and patching, OWASP Top 10, OWASP ASVS, API security, OSINT
 
 ## 🌐 Networks
 
