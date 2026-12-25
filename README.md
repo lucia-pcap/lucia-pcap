@@ -1,5 +1,5 @@
 <h1 align="center">Hey, there!👋 </h1>
-<h3 align="center">Cybersecurity Engineer | Computer Engineering student @ FIB-UPC </h3>
+<h3 align="center">Cybersecurity Engineer | AppSec | Computer Engineering student @ FIB-UPC </h3>
 
 <p align="center">
   <a href="https://lucia-pcap.github.io/"><img src="https://img.shields.io/badge/Portfolio-A8456B?style=for-the-badge" alt="Portfolio"></a>
